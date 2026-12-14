@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
 """The phone battery delivers its verdict at 3%.
 
-The accounting is the joke: a stranger's proposal got filmed, four
-calls from Mum got ignored, and the last light was spent checking
-for a text that never came.
+One specific detail does the work: the owner burned the charge
+watching battery-saving advice at full brightness, then did it
+again. No stacked complaints, no explaining the joke.
 """
 
 import os
 
 ENTRY = (
-    "3% left. You filmed a stranger's proposal, ignored your mum's "
-    "four calls, and used my last light to check if he texted back. "
-    "He hasn't."
+    "I'm at 3% because you watched 'how to save battery' "
+    "at full brightness. Twice."
 )
 
 
