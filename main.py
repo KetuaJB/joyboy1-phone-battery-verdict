@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""The phone battery finally speaks up at 3%.
+"""The phone battery delivers its verdict at 3%.
 
-The joke is the accounting: almost the whole charge was burned
-avoiding one email, so the battery's dying verdict is that a reply
-would have been cheaper for everyone.
+The accounting is the joke: a stranger's proposal got filmed, four
+calls from Mum got ignored, and the last light was spent checking
+for a text that never came.
 """
 
 import os
 
 ENTRY = (
-    "You spent 97% of me avoiding one email; at 3%, I'll say it — "
-    "replying would've cost less energy than both of us."
+    "3% left. You filmed a stranger's proposal, ignored your mum's "
+    "four calls, and used my last light to check if he texted back. "
+    "He hasn't."
 )
 
 
